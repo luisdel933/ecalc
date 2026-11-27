@@ -32,7 +32,3 @@ trunk build --release  # genera ./dist para publicar
 ```
 
 **Pruebas**: `cargo test` (valores, calculadora, AWG y circuitos serie/paralelo/AC).
-
-## Nota
-Este código se escribió sin acceso a un compilador. Si `cargo build` muestra algún error
-de API (versiones de eframe/web-sys), son ajustes menores.
