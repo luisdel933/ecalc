@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>eCalc</title>
+  
+<script type="module">
+import init, * as bindings from '/ecalc-59428a2304512e0b.js';
+
+const wasm = await init({ module_or_path: '/ecalc-8badbec312730fe0_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script>
+  <style>
+    html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #f4f4f0; }
+    canvas { width: 100%; height: 100%; display: block; }
+  </style>
+<link rel="modulepreload" href="/ecalc-59428a2304512e0b.js" crossorigin="anonymous" integrity="sha384-eALpazY4y6zWCnywG3+byUOhmhXQ2/4BcaKa9kmytf2l1xQIJlgZqzKv2s6NUAcv"><link rel="preload" href="/ecalc-8badbec312730fe0_bg.wasm" crossorigin="anonymous" integrity="sha384-wPkaa6n9Z7auZIhzJ4U7nYqjjieazig8p8fs0ttWNS9IYJnNzYzqzI8AWPcS+eYG" as="fetch" type="application/wasm"></head>
+<body>
+  <canvas id="the_canvas_id"></canvas>
+</body>
+</html>
