@@ -1,0 +1,3 @@
+# Rutas relativas: la web funciona en cualquier carpeta (por ejemplo usuario.github.io/ecalc/)
+[build]
+public_url = "./"
